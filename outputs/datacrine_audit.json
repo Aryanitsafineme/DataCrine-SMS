@@ -1,0 +1,76 @@
+{
+  "dataset": {
+    "path": "SMSSpamCollection",
+    "rows": 5572,
+    "label_counts": {
+      "ham": 4825,
+      "spam": 747
+    }
+  },
+  "holdout_eval": {
+    "logreg": {
+      "accuracy": 0.9865229110512129,
+      "f1": 0.9498327759197325,
+      "precision": 0.9403973509933775,
+      "recall": 0.9594594594594594,
+      "n_train": 4451,
+      "n_test": 1113
+    },
+    "rf": {
+      "accuracy": 0.9820305480682839,
+      "f1": 0.927536231884058,
+      "precision": 1.0,
+      "recall": 0.8648648648648649,
+      "n_train": 4451,
+      "n_test": 1113
+    }
+  },
+  "flagging": {
+    "cv_folds": 5,
+    "threshold": 0.85,
+    "flagged_count": 8,
+    "total": 5572
+  },
+  "exclusion_eval": {
+    "logreg": {
+      "baseline": {
+        "accuracy": 0.9820627802690582,
+        "f1": 0.9324324324324325,
+        "precision": 0.9387755102040817,
+        "recall": 0.9261744966442953,
+        "n_train": 4457,
+        "n_test": 1115
+      },
+      "after_exclusion": {
+        "accuracy": 0.9865229110512129,
+        "f1": 0.9498327759197325,
+        "precision": 0.9403973509933775,
+        "recall": 0.9594594594594594,
+        "n_train": 4451,
+        "n_test": 1113
+      },
+      "excluded_rows": 8,
+      "kept_rows": 5564
+    },
+    "rf": {
+      "baseline": {
+        "accuracy": 0.9721973094170404,
+        "f1": 0.8838951310861424,
+        "precision": 1.0,
+        "recall": 0.7919463087248322,
+        "n_train": 4457,
+        "n_test": 1115
+      },
+      "after_exclusion": {
+        "accuracy": 0.9820305480682839,
+        "f1": 0.927536231884058,
+        "precision": 1.0,
+        "recall": 0.8648648648648649,
+        "n_train": 4451,
+        "n_test": 1113
+      },
+      "excluded_rows": 8,
+      "kept_rows": 5564
+    }
+  }
+}

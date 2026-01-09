@@ -1,0 +1,9 @@
+row_id,label,text,conf_logreg,conf_rf
+68,spam,"Did you hear about the new ""Divorce Barbie""? It comes with all of Ken's stuff!",0.8785978752072874,0.94
+751,spam,"Do you realize that in about 40 years, we'll have thousands of old ladies running around with tattoos?",0.9140882693579544,0.9766666666666667
+869,spam,Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r,0.8684395005726462,0.87
+1469,spam,Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day 09099726395 Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL,0.8817229809963079,0.9366666666666666
+2247,spam,"Hi ya babe x u 4goten bout me?' scammers getting smart..Though this is a regular vodafone no, if you respond you get further prem rate msg/subscription. Other nos used also. Beware!",0.8906075338693991,0.9
+2663,spam,"Hello darling how are you today? I would love to have a chat, why dont you tell me what you look like and what you are in to sexy?",0.92140595705087,0.9433333333333334
+2965,spam,"Do you ever notice that when you're driving, anyone going slower than you is an idiot and everyone driving faster than you is a maniac?",0.9542827074669239,0.9833333333333333
+4144,spam,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",0.8988472660161201,0.97
